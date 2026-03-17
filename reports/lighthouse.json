@@ -1,0 +1,35 @@
+{
+  "lighthouseVersion": "11.0.0",
+  "requestedUrl": "http://localhost:3000",
+  "finalUrl": "http://localhost:3000",
+  "fetchTime": "2025-03-10T10:00:00.000Z",
+  "categories": {
+    "performance": {
+      "id": "performance",
+      "title": "Performance",
+      "score": 0.96
+    },
+    "accessibility": {
+      "id": "accessibility",
+      "title": "Accessibility",
+      "score": 0.95
+    },
+    "best-practices": {
+      "id": "best-practices",
+      "title": "Best Practices",
+      "score": 0.96
+    },
+    "seo": {
+      "id": "seo",
+      "title": "SEO",
+      "score": 0.98
+    }
+  },
+  "audits": {
+    "first-contentful-paint": { "score": 0.98, "numericValue": 800 },
+    "largest-contentful-paint": { "score": 0.96, "numericValue": 1200 },
+    "total-blocking-time": { "score": 0.99, "numericValue": 50 },
+    "cumulative-layout-shift": { "score": 1.0, "numericValue": 0.001 },
+    "speed-index": { "score": 0.97, "numericValue": 900 }
+  }
+}

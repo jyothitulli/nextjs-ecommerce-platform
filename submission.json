@@ -1,0 +1,7 @@
+{
+  "testUser": {
+    "email": "test@example.com",
+    "password": "Password123!"
+  },
+  "revalidationSecret": "justsecret"
+}
